@@ -1,5 +1,7 @@
 # AIS-OS — AI Operating System starter kit for Claude Code
 
+> **Personal fork by [Avi Parmar](https://github.com/AviParmar21234).** Based on [Nate Herk's AIS-OS starter kit](https://github.com/nateherkai/AIS-OS) — original frameworks (Three Ms, Four Cs) © 2026 Nate Herk, used here under MIT with attribution. This is my working copy as I personalize and extend the kit for my own operating system.
+
 A free, MIT-licensed starter kit that turns Claude Code into your personal **AI Operating System (AIOS)**. Audience: anyone building automations — solopreneurs, small business operators, managers, creators, AI consultants. Pairs with a companion masterclass video.
 
 The kit personalizes itself to you via an `/onboard` interview, then gives you two recurring thinking skills (`/audit`, `/level-up`) to keep building leverage week over week.
