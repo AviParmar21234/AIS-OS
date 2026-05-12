@@ -1,135 +1,134 @@
-# AIS-OS — AI Operating System starter kit for Claude Code
+# ParmarAI OS — AI Operating System for an AI Consulting Practice
 
-> **Personal fork by [Avi Parmar](https://github.com/AviParmar21234).** Based on [Nate Herk's AIS-OS starter kit](https://github.com/nateherkai/AIS-OS) — original frameworks (Three Ms, Four Cs) © 2026 Nate Herk, used here under MIT with attribution. This is my working copy as I personalize and extend the kit for my own operating system.
+> **Personal fork by [Avi Parmar](https://github.com/AviParmar21234).** Built on [Nate Herk's AIS-OS starter kit](https://github.com/nateherkai/AIS-OS) (MIT-licensed). Frameworks Three Ms of AI™ and Four Cs of an AIOS™ © 2026 Nate Herk, used here with attribution. Extended and personalized for ParmarAI's client and operations workflow.
 
-A free, MIT-licensed starter kit that turns Claude Code into your personal **AI Operating System (AIOS)**. Audience: anyone building automations — solopreneurs, small business operators, managers, creators, AI consultants. Pairs with a companion masterclass video.
-
-The kit personalizes itself to you via an `/onboard` interview, then gives you two recurring thinking skills (`/audit`, `/level-up`) to keep building leverage week over week.
-
-> **AIS-OS** stands for **AI Automation Society OS** — the way Nate designed this AIOS to be set up for members of his community, [AI Automation Society](https://www.skool.com/ai-automation-society). The kit is universal (it works for anyone), but the structure mirrors how AIS members run their own businesses on top of it.
+ParmarAI OS is the personal operating system I use to run [ParmarAI](https://parmarai.com) — a premium web design practice with AI-powered add-ons for small and mid-sized service businesses. This repo is open so other solo operators running consulting practices can fork, replace the ParmarAI specifics with their own, and run a similar setup.
 
 ---
 
-## The litmus test
+## What ParmarAI does
 
-> **"While you're not at your desk, your AIS-OS observes one real-world event and produces an output that's faster and more accurate than what you'd produce yourself."**
+Premium AI-powered web design for service businesses. Common engagements:
 
-Every design decision in this kit rolls up to that test. If a layer, skill, or template doesn't contribute to it, it doesn't ship.
+- Conversion-focused site rebuilds
+- Lead capture + intake form automation
+- AI chatbot for FAQ + booking deflection
+- Booking flow with calendar handoff
+- Automated follow-up sequence after first contact
 
----
-
-## How you'll know it's working
-
-Three felt **success indicators** tell you the AIOS is actually changing how you work. Not KPIs — there's no objective metric. These are lived experiences that show up in your week.
-
-**1. Team-reaches-out:**
-
-> *"A teammate messages you with a question. You realize your AIOS would answer it better, faster, and with exact sources — even if you were awake and free. So you ask your AIOS too. That's the moment you stop being a bottleneck for your own knowledge."*
-
-**2. Context-switching reduction:**
-
-> *"You stop opening new tabs. You stop launching the desktop app. When something new lands, your first move is to ask the AIOS, not to open six things. The default surface for thought work shifts. Silent. Compounding."*
-
-**3. Knowledge-leaves-your-head:**
-
-> *"You stop trying to remember business facts. You don't rehearse what you decided last quarter or what your customer said in that meeting. You trust the retrieval. The AIOS holds the truth, you hold the questions."*
-
-**Personal foundation → company AI-readiness.** Once these indicators show up for one person, the same data architecture powers everything else. Custom dashboards on the data you already collect. Automations on top of the connections you already wired. Team rollout where everyone has theirs. *A company where every operator runs a personal AIOS is a company that's actually AI-ready.*
-
-The kit teaches personal AIOS first. Everything scales from there.
+Vertical focus: real estate, hospitality, professional services, local services.
 
 ---
 
-## Two frameworks
+## What this OS does for ParmarAI
 
-The kit teaches two complementary frameworks. **Three Ms first, Four Cs second.** Without the brain rewire, the architecture is just a folder structure.
+Compresses the four constant context-switches in a one-person consulting practice: **prospecting → discovery → proposal → delivery.** Each surface below maps to one part of the workflow.
 
-### The Three Ms — operator brain (how you think)
+| Surface | Role |
+|---|---|
+| `CLAUDE.md` | Operating manual — how Claude should help me run ParmarAI |
+| `context/` | Static facts: about me, about the business, this quarter's priorities |
+| `connections.md` | Registry of every tool the OS can reach (CRM, email, calendar, payments) |
+| `parmarai/` | Service templates, discovery intake, proposal scaffolds, project tracker |
+| `.claude/skills/` | Capabilities — original ParmarAI skills + inherited framework skills |
+| `decisions/log.md` | Append-only record of what I decided and why |
+
+---
+
+## Skills
+
+### ParmarAI-original skills (mine)
+
+| Skill | What it does | When to run |
+|---|---|---|
+| `/new-client` | Walks a discovery conversation, captures intake answers, drafts a scope summary | After every first call with a prospect |
+| `/proposal` | Generates a proposal draft from a discovery brief — package, scope, price, timeline | After discovery is complete and scope is agreed |
+| `/project-status` | Generates a weekly client status update from project tracker notes | Friday afternoons before sending Monday update |
+
+### Framework skills (inherited from Nate Herk's AIS-OS — attributed)
+
+| Skill | What it does | When to run |
+|---|---|---|
+| `/onboard` | One-time setup wizard — 7-question interview + Day-1 file scaffold | Day 1 after cloning |
+| `/audit` | Four Cs scoreboard — structural gap report on the OS itself | Day 7, then weekly |
+| `/level-up` | Three Ms interview — find one automation per week, scope it, ship it | Every Friday |
+
+The framework skills are taken from the AIS-OS starter kit with attribution preserved in their files.
+
+---
+
+## Two frameworks I borrow (both credited to Nate Herk)
+
+> **Three Ms of AI™** and **Four Cs of an AIOS™** are trademarks of Nate Herk. © 2026 Nate Herk. Used in this fork under MIT with attribution. Full framework breakdown in `references/3ms-framework.md`.
+
+### The Three Ms — operator brain (how I think about AI work)
 
 | M | One-liner |
 |---|---|
 | **Mindset** | Default Shift, Function Breakdown, Curiosity Rule. *To what extent can AI be leveraged here?* |
-| **Method** | Find Constraint → EAD (Eliminate, Automate, Delegate) → Map Process → Pick Autonomy Level → Tie to KPI. |
+| **Method** | Find Constraint → EAD (Eliminate, Automate, Delegate) → Map Process → Pick Autonomy Level → Tie to KPI |
 | **Machine** | Lego Principle, Validation Chain, Bike Method, Intern Rule, Kill Switch. *Boring is beautiful. Workflows beat agents.* |
 
-Full breakdown in `references/3ms-framework.md`. The `/level-up` skill walks you through all three weekly.
+### The Four Cs — what the OS is built around
 
-> *The Three Ms of AI™ is a trademark of Nate Herk. © 2026 Nate Herk.*
-
-### The Four Cs — architecture (what you build)
-
-| # | Layer | One-liner | "This layer is in place" test |
-|---|---|---|---|
-| 1 | **Context** | Knows your business | Fresh Claude session answers "what does this business do and who works here?" without browsing |
-| 2 | **Connections** | Reaches your stuff | "What's on my calendar tomorrow and what tasks are due?" → live data, no paste |
-| 3 | **Capabilities** | Knows how to do the work | A short phrase triggers a multi-step workflow that produces an artifact |
-| 4 | **Cadence** | Runs without being asked | Laptop closed. A brief lands in the inbox. A teammate messages it and gets a real answer |
-
-**Brand line:** Context. Connections. Capabilities. Cadence.
-
-> *The Four Cs of an AIOS™ is a trademark of Nate Herk. © 2026 Nate Herk.*
-
-Dependency graph: Context is non-skippable. Connections + Capabilities can build in parallel. Cadence is last — don't automate workflows that don't work manually.
-
----
-
-## What ships — 3 skills
-
-The kit is intentionally lean. Skills here are ideation prompts and thinking tools, not heavy automations. You hack on top of the structure.
-
-| Skill | Type | When to run |
+| # | Layer | One-liner |
 |---|---|---|
-| `/onboard` | Setup wizard (one-time) | Day 1, immediately after clone. 7-question interview. Generates Day-1 file set + fills `CLAUDE.md`. |
-| `/audit` | Recurring thinking skill | Day 7, then weekly. Four-Cs gap report. Read-only. Watch the score climb. |
-| `/level-up` | Recurring thinking skill | Day 14, then weekly. Three Ms interview (Mindset → Method → Machine). One run = one shipped artifact. |
-
-`/audit` asks *"is the AIOS built right?"* (form). `/level-up` asks *"what business leverage am I missing?"* (function). They work in series — fix structure first, then capability planning becomes meaningful.
-
----
-
-## Quick start
-
-1. **Clone the repo** to a working folder on your machine.
-2. **Open it in Claude Code** and run `/onboard`. Answer the 7 questions honestly. Voice samples must be pasted, not described. Takes ~15 minutes. Day-1 file set drops at the end.
-3. **Use it for a week.** Bring real questions. Make real decisions. Log them via `/decision` (or just append to `decisions/log.md`).
-4. **Day 7:** run `/audit`. Read the Four-Cs gap report. Pick one gap to close.
-5. **Day 14:** run `/level-up`. The Three Ms interview surfaces one automation worth building. Build it.
-6. **Week 3+:** weekly `/level-up` ritual. One shipped artifact per week.
+| 1 | **Context** | The OS knows my business |
+| 2 | **Connections** | The OS reaches my tools |
+| 3 | **Capabilities** | The OS knows how to do the work |
+| 4 | **Cadence** | The OS runs without being asked |
 
 ---
 
 ## Repo layout
 
 ```
-AIS-OS/
+ParmarAI-OS/
 ├── README.md
-├── CLAUDE.md                        ← Your operating manual (filled by /onboard)
-├── EXPANSIONS.md                    ← What to add as you grow
-├── LICENSE
-├── .gitignore
-├── aios-intake.md                   ← Source-of-truth for /onboard. Edit + re-run any time.
-├── connections.md                   ← Registry of every system your AIOS can reach
-├── context/                         ← About you, your business (filled by /onboard)
+├── CLAUDE.md                        ← Operating manual
+├── EXPANSIONS.md                    ← What to add as the practice grows
+├── LICENSE                          ← MIT (original AIS-OS license preserved)
+├── aios-intake.md                   ← Source-of-truth for /onboard
+├── connections.md                   ← Registry of tools the OS reaches
+├── context/                         ← About me, the business, priorities
+├── parmarai/                        ← Service templates and operations
+│   ├── service-menu.md
+│   ├── discovery-intake.md
+│   ├── proposal-template.md
+│   └── project-tracker.md
 ├── references/
-│   └── 3ms-framework.md             ← The operator brain
+│   └── 3ms-framework.md             ← Operator brain (Nate Herk, attributed)
 ├── decisions/
-│   └── log.md                       ← Append-only record of what was decided and why
-├── archives/                        ← Old stuff. Don't delete. Move here.
-└── .claude/
-    └── skills/
-        ├── onboard/SKILL.md
-        ├── audit/SKILL.md
-        └── level-up/SKILL.md
+│   └── log.md                       ← What was decided and why
+├── archives/                        ← Old stuff — don't delete, move here
+└── .claude/skills/
+    ├── new-client/SKILL.md          ← ParmarAI-original
+    ├── proposal/SKILL.md            ← ParmarAI-original
+    ├── project-status/SKILL.md      ← ParmarAI-original
+    ├── onboard/SKILL.md             ← Inherited, attributed
+    ├── audit/SKILL.md               ← Inherited, attributed
+    └── level-up/SKILL.md            ← Inherited, attributed
 ```
 
-See `EXPANSIONS.md` for what to add as you grow (`projects/`, `templates/`, `scripts/`, `.claude/agents/`, sub-OS folders, etc.).
+---
+
+## Quick start (if you fork this for your own consulting practice)
+
+1. **Fork the repo** and rename it for your business.
+2. **Clone locally** and open in Claude Code.
+3. **Run `/onboard`** — 7 questions, ~15 minutes. Drops your Day-1 file set.
+4. **Replace `parmarai/`** contents with your own service menu, intake, and templates. The structure stays — content swaps.
+5. **Use it for a week.** Bring real client questions. Log decisions via `decisions/log.md`.
+6. **Day 7:** run `/audit`. Read the Four Cs gap report. Close one gap.
+7. **Day 14:** run `/level-up`. The Three Ms interview surfaces one automation worth building. Build it.
+8. **Week 3+:** every Friday, `/level-up`. One shipped artifact per week.
 
 ---
 
 ## License + attribution
 
-MIT License. © 2026 Nate Herk.
+MIT License. Original framework © 2026 Nate Herk. Personal extensions (`parmarai/*`, `/new-client`, `/proposal`, `/project-status`) © 2026 Avi Parmar — also MIT-licensed.
 
 The Three Ms of AI™ and The Four Cs of an AIOS™ are trademarks of Nate Herk. Both frameworks ship in this repo with attribution. Use freely; don't repackage as your own.
 
-The companion masterclass video walks you through the kit step by step. Link will land here once it ships.
+If you fork this repo, keep the framework attribution lines intact — they're required by both the MIT license and the trademark notices.
